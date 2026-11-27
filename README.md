@@ -1,3 +1,13 @@
+# Tic Tac Toe — PC and VR
+
+## Current repository status
+
+Project settings and package metadata are present, but the `Assets/` directory is absent. The existing demo links describe an earlier build; they do not establish that this checkout is runnable.
+
+This documentation review did not run a build or verify the historical deployment links.
+
+## Original project documentation
+
 # Tic Tac Toe Game 
 
 Welcome to my rendition of the classic Tic Tac Toe game, developed using Unity. 
@@ -28,3 +38,13 @@ Interested in playing the game? Visit the [Releases](https://github.com/BernardM
 ## Connect and Collaborate
 For any questions, feedback, or collaboration ideas, please reach out to me on [LinkedIn](https://www.linkedin.com/in/bernard-masika/). I am always open to learning from and connecting with others.
 
+## Committed files
+
+- `LICENSE`
+- `Packages`/
+- `ProjectSettings`/
+- `settings.json`
+
+## License
+
+MIT. See [LICENSE](LICENSE).
